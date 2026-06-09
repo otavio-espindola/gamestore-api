@@ -12,6 +12,7 @@ public class GameRequest {
     @NotBlank
     private String genero;
 
+    @NotNull
     @Positive
     private Double preco;
 }
